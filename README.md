@@ -4,10 +4,6 @@
 
 > **Client Project · Production Use:** Custom zero-dependency budgeting and cash-flow suite built for a real HVAC/B2B client.
 
-| Executive Financial Dashboard | HBS Standard Balance Sheet & Financial Health |
-|---|---|
-| <img src="docs/screenshots/sbbt-dashboard.png" alt="SBBT Executive Financial Dashboard with 12-month trajectory and category totals" width="100%"> | <img src="docs/screenshots/sbbt-balance-sheet.png" alt="SBBT Executive Balance Sheet with GAAP equilibrium and liquidity ratios" width="100%"> |
-
 ---
 
 ### 📥 [Click Here to Download: SBBT_v1.6.1_Ready_To_Use.zip](https://github.com/Goanarchy/SBBT/releases/download/v1.6.1/SBBT_v1.6.1_Ready_To_Use.zip)
@@ -15,13 +11,21 @@
 > 1. **Download**: Click the link above to get **`SBBT_v1.6.1_Ready_To_Use.zip`**.
 > 2. **Extract**: Unzip the folder anywhere on your computer.
 > 3. **Launch**: Double-click **`index.html`** in any web browser (Chrome, Edge, Safari, Firefox).
-> 4. **User Guide**: Read **[`START_HERE_USER_GUIDE.md`](file:///c:/Users/Andrés%20Montoya/.gemini/antigravity-ide/scratch/nj-business-budget-v1/START_HERE_USER_GUIDE.md)** for the complete English & Spanish step-by-step walkthrough.
+> 4. **User Guide**: Read **[`START_HERE_USER_GUIDE.md`](./START_HERE_USER_GUIDE.md)** for the complete English & Spanish step-by-step walkthrough.
 > *(Optional)*: Open **`NJ_Small_Business_Budget_v1.6.1.xls`** if you prefer working in Microsoft Excel with native formula protection.  
 > *No server, installation, or internet connection required! Everything runs locally with 100% data privacy.*
 
+## 📸 Preview
+
+| Executive Financial Dashboard | HBS Standard Balance Sheet & Financial Health |
+| :---: | :---: |
+| ![SBBT Executive Financial Dashboard](docs/screenshots/sbbt-dashboard.png) | ![SBBT Executive Balance Sheet](docs/screenshots/sbbt-balance-sheet.png) |
+
+*12-month cash-flow trajectory and category totals alongside the GAAP-balanced Executive Balance Sheet and liquidity ratios (shown with sample NJ contractor data).*
+
 ---
 
-📖 **User Manual Available**: Check out the official bilingual guide **[`START_HERE_USER_GUIDE.md`](file:///c:/Users/Andrés%20Montoya/.gemini/antigravity-ide/scratch/nj-business-budget-v1/START_HERE_USER_GUIDE.md)** included inside every release package.
+📖 **User Manual Available**: Check out the official bilingual guide **[`START_HERE_USER_GUIDE.md`](./START_HERE_USER_GUIDE.md)** included inside every release package.
 
 
 ## 📅 Historical Release Log & Version Availability
@@ -44,7 +48,7 @@
 | **v1.1.0** | **October 25, 2026** | *Milestone Archive* | JSON Data Backup & Restore system (`Save Backup` / `Load Backup`), contextual cell hover tooltips with NJ statutory citations, seed data toggle. |
 | **v1.0.0** | **October 25, 2026** | *Baseline Foundation* | Initial 10-tab financial architecture, NJ Sales Tax (6.625%), CBT safe harbor (25-30%), IRS mileage deduction, native Excel export (`.xls` SpreadsheetML), localStorage persistence. |
 
-*Full historical changelog and release notes are maintained in [RELEASE_NOTES.md](file:///c:/Users/Andrés%20Montoya/.gemini/antigravity-ide/scratch/nj-business-budget-v1/RELEASE_NOTES.md).*
+*Full historical changelog and release notes are maintained in [RELEASE_NOTES.md](./RELEASE_NOTES.md).*
 
 
 ## 📌 Executive Overview
