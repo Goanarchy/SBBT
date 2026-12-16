@@ -2,6 +2,8 @@
 **Master Business Dashboard | Executive Financial Control System (USD $)**
 *Official Release Date: October 30, 2026 | GitHub Repository: [github.com/Goanarchy/SBBT](https://github.com/Goanarchy/SBBT)*
 
+> **Client Project · Production Use:** Custom zero-dependency budgeting and cash-flow suite built for a real HVAC/B2B client.
+
 | Executive Financial Dashboard | HBS Standard Balance Sheet & Financial Health |
 |---|---|
 | <img src="docs/screenshots/sbbt-dashboard.png" alt="SBBT Executive Financial Dashboard with 12-month trajectory and category totals" width="100%"> | <img src="docs/screenshots/sbbt-balance-sheet.png" alt="SBBT Executive Balance Sheet with GAAP equilibrium and liquidity ratios" width="100%"> |
